@@ -1,4 +1,6 @@
 ﻿l_english:
+ ZAI_focus_tree:0 "Azir Focus Tree"
+ ZAI_focus_tree_desc:0 "Describe this focus tree." 
  ZAI_a_guns_a_gun:0 "A Gun's a Gun"
  ZAI_a_guns_a_gun_desc:0 "We need more guns, and we need less ponies complaining about the quality of the damned things, a gun is a gun at the end of the day."
  ZAI_a_trucks_a_truck:0 "A Truck's a Truck"
@@ -59,8 +61,8 @@
  ZAI_tribal_weaponsmiths_desc:0 "Describe this focus."
  ZAI_dwa_azir_focus_tree_focus_30:0 "New Focus 30"
  ZAI_dwa_azir_focus_tree_focus_30_desc:0 "Describe this focus."
- ZAI_dwa_azir_focus_tree_focus_31:0 "New Focus 31"
- ZAI_dwa_azir_focus_tree_focus_31_desc:0 "Describe this focus."
+ ZAI_charging_onwards:0 "Charging Onwards"
+ ZAI_charging_onwards_desc:0 "Describe this focus."
  ZAI_dwa_azir_focus_tree_focus_34:0 "New Focus 34"
  ZAI_dwa_azir_focus_tree_focus_34_desc:0 "Describe this focus."
  ZAI_dwa_azir_focus_tree_focus_5:0 "New Focus 5"

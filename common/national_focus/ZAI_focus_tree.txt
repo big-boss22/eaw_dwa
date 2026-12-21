@@ -3,6 +3,7 @@ focus_tree = {
     default = no
     country = {
         factor = 0
+
         modifier = {
             add = 10
             original_tag = ZAI
@@ -10,6 +11,8 @@ focus_tree = {
     }
     continuous_focus_position = { x = -1406 y = 942 }
     shared_focus = ZAI_azir_beginning
+    shared_focus = ZAI_tribal_military
+    shared_focus = ZAI_army_of_mercs
 }
     shared_focus = {
         id = ZAI_azir_beginning
@@ -48,7 +51,7 @@ focus_tree = {
 
     shared_focus = {
         id = ZAI_army_of_mercs
-        icon = GFX_goal_eaw_dwa_ZAI_army_of_mercs
+        icon = GFX_goal_eaw_dwa_azir_army_of_mercs
         x = 15
         y = 0
         cost = 5
@@ -117,7 +120,7 @@ focus_tree = {
     }
 
     shared_focus = {
-        id = ZAI_dwa_azir_focus_tree_focus_31
+        id = ZAI_charging_onwards
         icon = GFX_goal_generic_construct_civ_factory
         x = 9
         y = 1
@@ -279,7 +282,7 @@ focus_tree = {
         x = 9
         y = 2
         cost = 5
-        prerequisite = { focus = ZAI_dwa_ZAI_focus_tree_focus_31 }
+        prerequisite = { focus = ZAI_charging_onwards }
         completion_reward = {
             add_political_power = 50
         }
@@ -346,7 +349,7 @@ focus_tree = {
 
     shared_focus = {
         id = ZAI_our_friends_in_zarantia
-        icon = GFX_goal_generic_construct_civ_factory
+        icon = GFX_goal_our_friends_in_zarantia
         x = -6
         y = 3
         cost = 5
@@ -507,8 +510,8 @@ focus_tree = {
     }
 
     shared_focus = {
-        id = ZAI_intergration_efforts
-        icon = GFX_goal_eaw_dwa_azir_intergration_efforts
+        id = ZAI_integration_efforts
+        icon = GFX_goal_eaw_dwa_azir_integration_efforts
         x = 2
         y = 4
         cost = 5
@@ -585,7 +588,7 @@ focus_tree = {
         x = 4
         y = 5
         cost = 5
-        prerequisite = { focus = ZAI_intergration_efforts }
+        prerequisite = { focus = ZAI_integration_efforts }
         prerequisite = { focus = ZAI_guns_of_the_nightmare }
         completion_reward = {
             country_event = {

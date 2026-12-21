@@ -272,11 +272,11 @@ spriteTypes = {
         legacy_lazy_load = no
     }
     spriteType = {
-        name = GFX_goal_eaw_dwa_azir_intergration_efforts
+        name = GFX_goal_eaw_dwa_azir_integration_efforts
         texturefile = "gfx/interface/goals/eaw_dwa/eaw_dwa_azir_intergration_efforts.dds"
     }
     spriteType = {
-        name = GFX_goal_eaw_dwa_azir_intergration_efforts_shine
+        name = GFX_goal_eaw_dwa_azir_integration_efforts_shine
         texturefile = "gfx/interface/goals/eaw_dwa/eaw_dwa_azir_intergration_efforts.dds"
         effectFile = "gfx/FX/buttonstate.lua"
         animation = {
@@ -735,6 +735,41 @@ spriteTypes = {
         }
         animation = {
             animationmaskfile = "gfx/interface/goals/eaw_dwa/eaw_dwa_azir_real_fire_support.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+        spriteType = {
+        name = GFX_goal_our_friends_in_zarantia
+        texturefile = "gfx/interface/goals/eaw_dwa/our_friends_in_zarantia.dds"
+    }
+    spriteType = {
+        name = GFX_goal_our_friends_in_zarantia_shine
+        texturefile = "gfx/interface/goals/eaw_dwa/our_friends_in_zarantia.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/eaw_dwa/our_friends_in_zarantia.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/eaw_dwa/our_friends_in_zarantia.dds"
             animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
             animationrotation = 90.0
             animationlooping = no
