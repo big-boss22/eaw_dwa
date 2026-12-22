@@ -19,6 +19,7 @@ country_event = {
             base = 1
         }
         complete_national_focus = ZAI_tribal_rule
+        custom_effect_tooltip = zai_azir_beginning_event_warning_key_tt
         hidden_effect = {
         every_owned_state = {
         set_demilitarized_zone = yes

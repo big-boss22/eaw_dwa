@@ -7,4 +7,7 @@
  ZAI_motorized_bonus_1:0 "Motorized Bonus I"
  ZAI_merc_rule_short:0 "Mercenary Rule"
  ZAI_Merc_rule_long:0 "Mercenary Rule"
-tribal_rule_key_tt:0 "This path is quite literally contentless, do not bother attempting to play it. It is a placeholder for future content."
+ ZAI_tribal_rule_key_tt:0 "This path is quite literally contentless, do not bother attempting to play it. It is a placeholder for future content."
+ ZAI_azir_beginning_event_warning_key_tt:0 "Do not attempt to play this path, it is a placeholder for future content."
+ ZAI_consolidating_our_space_key_tt:0 "We have secured the lands of Azir, but how do we maintain control over such a vast and diverse region?"
+ ZAI_so_whats_next_tt:0 "The lands of Azir have been secured, but what of the people? The tribes have been placated, but what of their future? What is the future of Azir?"
