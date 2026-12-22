@@ -7,7 +7,6 @@ recruit_character = ZAI_tin_zinan
 recruit_character = ZAI_midnight_spirit
 add_ideas = ZAI_rowdy_chieftains
 
-# Politics selected in the builder
 set_politics = {
     ruling_party = neutrality
     last_election = "1936.1.1"

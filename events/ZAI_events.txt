@@ -147,6 +147,7 @@ country_event = {
         ai_chance = {
             base = 1
         }
+        set_country_flag = ZAI_path_locked_in
         country_event = {
             id = windspause.2
             days = 3
@@ -155,6 +156,9 @@ country_event = {
 }
 
 country_event = {
+    immediate = {
+        mark_focus_tree_layout_dirty = yes
+    }
     id = windspause.2
     title = windspause.2.t
     desc = windspause.2.d
@@ -167,6 +171,6 @@ country_event = {
         ai_chance = {
             base = 1
         }
-        add_political_power = 25
+        complete_national_focus = ZAI_so_whats_next
     }
 }

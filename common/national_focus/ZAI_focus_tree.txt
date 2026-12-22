@@ -29,6 +29,8 @@ focus_tree = {
         ai_will_do = {
             factor = 1
         }
+        allow_branch = {
+        }
     }
 
     shared_focus = {
@@ -84,7 +86,7 @@ focus_tree = {
             always = no
         }
         completion_reward = {
-            add_political_power = 50
+            custom_effect_tooltip = tribal_rule_key_tt
         }
         ai_will_do = {
             factor = 1
@@ -111,6 +113,14 @@ focus_tree = {
                 country_event = {
                     id = winglessone.1
                     days = 3
+                }
+                ZAI = {  
+                set_cosmetic_tag = ZAI_midnight
+                    }
+                set_party_name = {
+                    ideology = neutrality
+                    long_name = ZAI_Merc_rule_long
+                    name = ZAI_merc_rule_short
                 }
             }
         }
@@ -176,6 +186,7 @@ focus_tree = {
                 bonus = 0.5
                 uses = 1
                 category = infantry_equipment
+                name = ZAI_infantry_bonus_1
             }
             ZAI = {
             add_equipment_to_stockpile = {
@@ -202,6 +213,7 @@ focus_tree = {
             	bonus = 0.5
             	uses = 1
             	category = motorized_equipment
+                name = ZAI_motorized_bonus_1
             }
             ZAI = {
             add_equipment_to_stockpile = {
@@ -340,6 +352,7 @@ focus_tree = {
             	bonus = 0.5
             	uses = 1
             	category = artillery
+                name = ZAI_artillery_bonus_1
             }
         }
         ai_will_do = {
@@ -591,6 +604,7 @@ focus_tree = {
         prerequisite = { focus = ZAI_integration_efforts }
         prerequisite = { focus = ZAI_guns_of_the_nightmare }
         completion_reward = {
+            set_country_flag = ZAI_debugslop1
             country_event = {
                 id = desertsecure.1
                 days = 3
@@ -617,5 +631,58 @@ focus_tree = {
         }
         ai_will_do = {
             factor = 1
+        }
+    }
+
+    #################################
+    ### MIDNIGHT PRE-BAT WAR TREE ###
+    #################################
+shared_focus = {
+	id = ZAI_so_whats_next
+	icon = GFX_goal_generic_construct_civ_factory
+	cost = 1
+	x = 0
+	y = 2
+    relative_position_id = ZAI_the_winds_pause
+
+    allow_branch = {
+        has_country_flag = ZAI_debugslop1
+        }
+
+	completion_reward = {
+		custom_effect_tooltip = ZAI_so_whats_next_tt
+		hidden_effect = {
+            mark_focus_tree_layout_dirty = yes
+		}
+	}
+}
+
+    shared_focus = {
+        id = ZAI_temporary_1
+        cost = 1
+        x = -4
+        y = -2
+        relative_position_id = ZAI_so_whats_next
+        prerequisite = {
+            focus = ZAI_so_whats_next
+        }
+
+        completion_reward = {
+            add_political_power = 50
+        }
+    }
+
+    shared_focus = {
+        id = ZAI_temporary_2
+        cost = 1
+        x = 4
+        y = -2
+        relative_position_id = ZAI_so_whats_next
+        prerequisite = {
+            focus = ZAI_so_whats_next
+        }
+
+        completion_reward = {
+            add_political_power = 50
         }
     }
